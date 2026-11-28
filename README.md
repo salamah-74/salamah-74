@@ -1,4 +1,4 @@
-## Hi, I'm Salameh
+## Hi, I'm Salameh Mahmoud
 
 I'm a Computer Science with Artificial Intelligence graduate from the **University of Nottingham** (2026). I like building practical software, from Windows desktop apps that talk to network hardware to multi-agent AI systems with real guardrails, and then measuring whether they actually work.
 
